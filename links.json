@@ -94,7 +94,7 @@
     "created": "2026-11-29T09:22:44.365Z",
     "maxClicks": null,
     "passwordHash": null,
-    "hidden": true,
+    "hidden": false,
     "schedule": null
   },
   "r": {
