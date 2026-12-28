@@ -112,5 +112,14 @@
     "passwordHash": null,
     "hidden": false,
     "schedule": null
+  },
+  "dag": {
+    "title": "",
+    "url": "https://ultra.kesherhk.info/external/paymentPage/329737",
+    "created": "2026-12-28T17:09:53.645Z",
+    "maxClicks": null,
+    "passwordHash": null,
+    "hidden": false,
+    "schedule": null
   }
 }
